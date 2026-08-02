@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Tailwind Page</title>
+
+    <!-- Tailwind CSS from CDN: good for learning and quick experiments. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-100 text-slate-900">
+    <!-- Page wrapper keeps the content centered and gives it breathing room. -->
+    <main class="min-h-screen px-6 py-10">
+      <section class="mx-auto max-w-4xl">
+        <!-- Header area. -->
+        <header class="mb-8">
+          <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-teal-700">
+            HTML + Tailwind CSS
+          </p>
+          <h1 class="text-4xl font-bold">A simple designer profile page</h1>
+          <p class="mt-3 max-w-2xl text-lg text-slate-600">
+            This page shows the basic structure of an HTML document and how
+            Tailwind utility classes style elements directly in the markup.
+          </p>
+        </header>
+
+        <!-- Card grid. Each card is just a div with padding, border, and background classes. -->
+        <div class="grid gap-5 md:grid-cols-3">
+          <article class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+            <h2 class="text-xl font-semibold">About me</h2>
+            <p class="mt-3 text-slate-600">
+              I am a designer who likes clear layouts, thoughtful details, and
+              interfaces that feel easy to use.
+            </p>
+          </article>
+
+          <article class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+            <h2 class="text-xl font-semibold">What I practice</h2>
+            <ul class="mt-3 space-y-2 text-slate-600">
+              <li>Product design</li>
+              <li>Design systems</li>
+              <li>Simple visual hierarchy</li>
+            </ul>
+          </article>
+
+          <article class="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+            <h2 class="text-xl font-semibold">Tiny CSS idea</h2>
+            <p class="mt-3 text-slate-600">
+              Classes like <span class="font-mono text-sm text-teal-700">p-5</span>,
+              <span class="font-mono text-sm text-teal-700">bg-white</span>, and
+              <span class="font-mono text-sm text-teal-700">rounded-lg</span>
+              are Tailwind shortcuts for common CSS rules.
+            </p>
+          </article>
+        </div>
+
+        <!-- Button example. -->
+        <div class="mt-8 rounded-lg bg-teal-700 p-6 text-white">
+          <h2 class="text-2xl font-semibold">One highlighted block</h2>
+          <p class="mt-2 max-w-2xl text-teal-50">
+            This block uses a different background color to create contrast.
+            Tailwind makes this kind of styling quick because every class maps
+            to a small CSS decision.
+          </p>
+          <button class="mt-5 rounded-md bg-white px-4 py-2 font-semibold text-teal-800 hover:bg-teal-50">
+            Example button
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
