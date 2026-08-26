@@ -1,0 +1,71 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-brand-blue: #6750A4;
+  --schemes-primary: #6750A4;
+  --schemes-on-primary: #FFFFFF;
+  --schemes-primary-container: #EADDFF;
+  --schemes-on-primary-container: #4F378A;
+  --schemes-secondary-container: #E8DEF8;
+  --schemes-on-secondary-container: #4A4459;
+  --schemes-surface: #FEF7FF;
+  --schemes-surface-container-low: #F7F2FA;
+  --schemes-surface-container-high: #ECE6F0;
+  --schemes-on-surface: #1D1B20;
+  --schemes-on-surface-variant: #49454F;
+  --schemes-inverse-surface: #322F35;
+  --schemes-inverse-on-surface: #F5EFF7;
+  --schemes-outline: #79747E;
+  --schemes-outline-variant: #CAC4D0;
+  --corner-extra-small: 4px;
+  --corner-large: 16px;
+  --static-body-large-tracking: 0.5px;
+  --static-body-large-size: 16px;
+  --static-body-large-weight: 400;
+  --static-body-large-font: Roboto;
+  --static-body-large-line-height: 24px;
+  --static-body-medium-tracking: 0.25px;
+  --static-body-medium-size: 14px;
+  --static-body-medium-weight: 400;
+  --static-body-medium-font: Roboto;
+  --static-body-medium-line-height: 20px;
+  --static-headline-small-tracking: 0px;
+  --static-headline-small-size: 24px;
+  --static-headline-small-weight: 400;
+  --static-headline-small-font: Roboto;
+  --static-headline-small-line-height: 32px;
+  --static-label-large-tracking: 0.10000000149011612px;
+  --static-label-large-size: 14px;
+  --static-label-large-weight: 500;
+  --static-label-large-font: Roboto;
+  --static-label-large-line-height: 20px;
+  --static-label-small-tracking: 0.5px;
+  --static-label-small-size: 11px;
+  --static-label-small-weight: 500;
+  --static-label-small-font: Roboto;
+  --static-label-small-line-height: 16px;
+  --static-title-medium-tracking: 0.15000000596046448px;
+  --static-title-medium-size: 16px;
+  --static-title-medium-weight: 500;
+  --static-title-medium-font: Roboto;
+  --static-title-medium-line-height: 24px;
+  --m3-sys-light-primary: #6750A4;
+  --m3-sys-light-on-primary: #FFFFFF;
+  --m3-sys-light-primary-container: #EADDFF;
+  --m3-sys-light-on-primary-container: #4F378A;
+  --m3-sys-light-secondary-container: #E8DEF8;
+  --m3-sys-light-on-secondary-container: #4A4459;
+  --m3-sys-light-surface: #FEF7FF;
+  --m3-sys-light-surface-container-low: #F7F2FA;
+  --m3-sys-light-surface-container-high: #ECE6F0;
+  --m3-sys-light-on-surface: #1D1B20;
+  --m3-sys-light-on-surface-variant: #49454F;
+  --m3-sys-light-inverse-surface: #322F35;
+  --m3-sys-light-inverse-on-surface: #F5EFF7;
+  --m3-sys-light-outline: #79747E;
+  --m3-sys-light-outline-variant: #CAC4D0;
+  --m3-add-on-placeholder-image: #ECE6F0;
+  --m3-elevation-light-3: 0px 1px 3px 0px #0000004D, 0px 4px 8px 3px #00000026;
+}
